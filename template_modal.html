@@ -4,6 +4,7 @@
   <meta charset="utf-8"/>
   <!-- The first thing to do is load the initial Google javascript library for charting -->
   <script src="https://www.gstatic.com/charts/loader.js"></script>
+  <script src="libs/csv-query.js"></script>
 
   <!-- The next thing to do is to define what our Google Chart will be about, which is what the following script section does -->
   <script type="application/javascript">
@@ -12,7 +13,7 @@
       var X_Axis_Title = "Year";
       var Y_Axis_Title = "UFOs Sighted";
       var Google_Spreadsheet_Link = 
-        'https://docs.google.com/spreadsheets/d/1kb9SPsioe0163b2_xICUp1sOvYGQtBmiLiSkEeW1u-Y/edit#gid=0';
+        'data/sheets/template-modal-example.csv';
     // ELLEN: END OF VARIABLE SECTION 
 
     // Load more Google javascript
@@ -25,7 +26,7 @@
     //  1. set up the data query in the way that Google needs it (but don't get  the data yet)
     //  2. Send that data query to another function (called handleQueryResponse) that will actually pull the data and create the graph 
     function drawGID() {
-      var query = new google.visualization.Query(Google_Spreadsheet_Link);
+      var query = new CsvQuery(Google_Spreadsheet_Link);
       query.send(handleQueryResponse);
     }
 

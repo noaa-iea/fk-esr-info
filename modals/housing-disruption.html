@@ -14,8 +14,8 @@
     </script>
     
     <script src="https://www.gstatic.com/charts/loader.js"></script>
-	    <script src="https://noaa-iea.github.io/plotJS-extra/GoogleChartsWrapper.js"></script>
-	    <script src="https://noaa-iea.github.io/plotJS-extra/CreateModalContent.js"></script>
+	    <script src="../libs/csv-query.js"></script><script src="../libs/GoogleChartsWrapper.js"></script>
+	    <script src="../libs/CreateModalContent.js"></script>
     <link rel="stylesheet" href="https://marinebon.org/infographiqJS/libs/infographiq_v1.0/infographiq.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" />
     
@@ -23,7 +23,7 @@
       google.charts.load('current', {packages: ['corechart']});
 
       google.charts.setOnLoadCallback(function() {
-        var DataSourceURL = "https://docs.google.com/spreadsheets/d/1_o8HOiZ_35uajupEsw6xLSsneTBTeLh0bqvFQvMpBNY/gviz/tq?gid=0&headers=1";
+        var DataSourceURL = "../data/icons_to_data.csv";
         var url = window.location.pathname;
         var icon = url.substring(url.lastIndexOf('/')+1, url.lastIndexOf('.'));
         createFKContent(DataSourceURL, icon);

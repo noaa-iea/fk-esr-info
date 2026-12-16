@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="https://noaa-iea.github.io/plotJS-extra/google-tooltip.css" />
     <script src="https://www.gstatic.com/charts/loader.js"></script>
-    <script src="https://noaa-iea.github.io/plotJS-extra/GoogleChartsWrapper.js"></script>
+    <script src="libs/csv-query.js"></script><script src="libs/GoogleChartsWrapper.js"></script>
 			<script src="https://code.jquery.com/jquery-1.9.1.min.js"
   integrity="sha256-wS9gmOZBqsqWxgIVgA8Y9WcQOa7PgSIX+rPA0VL2rbQ="
   crossorigin="anonymous"></script>
@@ -35,7 +35,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1zvpNCi6-Va2pAJO0fFWIhIDska7LkVa0NRk2SZh7bm4/edit#gid=697243976',
+          Google_Spreadsheet_Link: 'data/sheets/coral-species-richness.csv',
           YAxisTitle: 'Species Richness',
           targetElement: 'chart1'
         });  
@@ -43,7 +43,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1pouebRKHGKyUFdmtw8QKexY7JceJOyVoETKRbE4q2h8/edit#gid=376679084',
+          Google_Spreadsheet_Link: 'data/sheets/calcification.csv',
           YAxisTitle: 'Hard Coral Carbonate Production',
           targetElement: 'chart2',
           twoYAxes: true,
@@ -53,7 +53,7 @@
   
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/13ikK9kUGHB1w48MDxE-LlayHuhnNEMMke6jc2mOVfXU/edit#gid=373524529',
+          Google_Spreadsheet_Link: 'data/sheets/coral-living-tissue.csv',
           YAxisTitle: 'Average Live Tissue Area (cm)',
           targetElement: 'chart3'
         });  
@@ -61,7 +61,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1zzdbZ1qou8S2HzRNsi9fPqo2rmwQ0RB0y5oiJTkgZq0/edit#gid=204211971',
+          Google_Spreadsheet_Link: 'data/sheets/octocoral-density.csv',
           YAxisTitle: 'Mean Density',
           targetElement: 'chart4'
         });  
@@ -69,7 +69,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1-TA6LdRybxs98CRTjtjeS3PBHKYBjTg1sPut7ZDIgAw/edit#gid=609509037',
+          Google_Spreadsheet_Link: 'data/sheets/seagrass.csv',
           YAxisTitle: 'Total Seagrass Abundance (All Species)',
           targetElement: 'chart5'
         });  

@@ -5,14 +5,14 @@
     <meta charset="utf-8" />
 
     <script src="https://www.gstatic.com/charts/loader.js"></script>
-    <script src="https://noaa-iea.github.io/plotJS-extra/GoogleChartsWrapper.js"></script>
+    <script src="libs/csv-query.js"></script><script src="libs/GoogleChartsWrapper.js"></script>
 
     <script>
       google.charts.load('current', {packages: ['corechart']});
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1UVf5BjSu0VoOIDuiYLDansze-gZhcFAAaXiY3SAd4BA/edit#gid=373868952',
+          Google_Spreadsheet_Link: 'data/sheets/cruise-passenger-visits.csv',
           YAxisTitle: 'Cruise Passenger Visits',
           threshold_year: 2011,
           targetElement: 'chart1',

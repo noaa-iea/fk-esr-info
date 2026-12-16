@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="https://noaa-iea.github.io/plotJS-extra/google-tooltip.css" />
     <script src="https://www.gstatic.com/charts/loader.js"></script>
-    <script src="https://noaa-iea.github.io/plotJS-extra/GoogleChartsWrapper.js"></script>
+    <script src="libs/csv-query.js"></script><script src="libs/GoogleChartsWrapper.js"></script>
 			<script src="https://code.jquery.com/jquery-1.9.1.min.js"
   integrity="sha256-wS9gmOZBqsqWxgIVgA8Y9WcQOa7PgSIX+rPA0VL2rbQ="
   crossorigin="anonymous"></script>
@@ -35,7 +35,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/16Rnz1SgKGFfb5Rg3-91d3eFL18mmRZRKFxcf6XMT1rw/edit#gid=482044818',
+          Google_Spreadsheet_Link: 'data/sheets/resident-population.csv',
           YAxisTitle: 'Population',
           targetElement: 'chart1'
         });  
@@ -43,7 +43,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1UVf5BjSu0VoOIDuiYLDansze-gZhcFAAaXiY3SAd4BA/edit#gid=373868952',
+          Google_Spreadsheet_Link: 'data/sheets/cruise-passenger-visits.csv',
           YAxisTitle: 'Cruise Passenger Visits',
           targetElement: 'chart2'
         });  
@@ -51,7 +51,7 @@
   
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1vIWYzo9CuP78ES4-2d2Iq3oQ7BGdQRJVm_oQeUxsloM/edit#gid=0',
+          Google_Spreadsheet_Link: 'data/sheets/registered-vessels.csv',
           YAxisTitle: 'Registered Vessels',
           targetElement: 'chart3'
         });  
@@ -59,7 +59,7 @@
   
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1MFfi2HzW7AoZPmMDDRECe31XMKhKNxwU8TrkNfdwIew/edit#gid=624703045',
+          Google_Spreadsheet_Link: 'data/sheets/wastewater-treatment.csv',
           YAxisTitle: '% of Households Connected to Sewer System',
           targetElement: 'chart4'
         });  

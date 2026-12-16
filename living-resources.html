@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="https://noaa-iea.github.io/plotJS-extra/google-tooltip.css" />
     <script src="https://www.gstatic.com/charts/loader.js"></script>
-    <script src="https://noaa-iea.github.io/plotJS-extra/GoogleChartsWrapper.js"></script>
+    <script src="libs/csv-query.js"></script><script src="libs/GoogleChartsWrapper.js"></script>
 		<script src="https://code.jquery.com/jquery-1.9.1.min.js"
   integrity="sha256-wS9gmOZBqsqWxgIVgA8Y9WcQOa7PgSIX+rPA0VL2rbQ="
   crossorigin="anonymous"></script>
@@ -35,7 +35,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1zvpNCi6-Va2pAJO0fFWIhIDska7LkVa0NRk2SZh7bm4/edit#gid=697243976',
+          Google_Spreadsheet_Link: 'data/sheets/coral-species-richness.csv',
           YAxisTitle: 'Species Richness',
           targetElement: 'chart1'
         });  
@@ -43,7 +43,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1GOMFGRZYWF1kA061IHYiutgFJcPnU2LIkiPUoJ5RDg8/edit#gid=517217035',
+          Google_Spreadsheet_Link: 'data/sheets/fish-diversity-protected.csv',
           YAxisTitle: 'Mean effective number of fish species',
           targetElement: 'chart2'
         });  
@@ -51,7 +51,7 @@
   
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1TGGK0K_G_7_ZcS7AJva0TNkrU-nNwfKRhx5NRnp8y_w/edit#gid=399962298',
+          Google_Spreadsheet_Link: 'data/sheets/lionfish.csv',
           YAxisTitle: 'Average Abundance',
           targetElement: 'chart3'
         });  
@@ -59,7 +59,7 @@
   
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1svt7rZXeEvc13dBg81g3gLlezUxaFHjWN780Q5Qrfbo/edit#gid=1581640865',
+          Google_Spreadsheet_Link: 'data/sheets/reef-fish-diversity.csv',
           YAxisTitle: 'Mean Density',
           targetElement: 'chart4'
         });  
@@ -67,7 +67,7 @@
       
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1ih7EmjbK8WrCOBvpFTPEIwA_zlGVgmyx_gZw2Y6nHQM/edit#gid=49603026',
+          Google_Spreadsheet_Link: 'data/sheets/sponges-soft-corals.csv',
           YAxisTitle: 'Number of Colonies',
           targetElement: 'chart5'
         });  
@@ -75,7 +75,7 @@
 
       google.charts.setOnLoadCallback(function() {
         GraphWrapper({
-          Google_Spreadsheet_Link: 'https://docs.google.com/spreadsheets/d/1j77SqV3RopdN55zdrH-Ps5fZH28K_jWLAfgudqQWCKQ/edit#gid=332542465',
+          Google_Spreadsheet_Link: 'data/sheets/stony-coral-density.csv',
           YAxisTitle: 'Mean Density',
           targetElement: 'chart6'
         });  
